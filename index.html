@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaStudio — Creative Web Agency &amp; Integrated AI Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Host Website Header -->
+  <header class="header">
+    <div class="container nav-row">
+      <a href="#top" class="brand">
+        <span class="brand-mark">NS</span>
+        <span>Nova<strong>Studio</strong></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#packages">Packages</a>
+        <a href="#ai-architecture">AI Integration</a>
+        <button type="button" class="btn-blue btn-sm" id="hero-open-chat">Ask NovaBot AI</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Host Website Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill-teal">Web Engineering &amp; AI Solutions Studio</span>
+          <h1>We Build Interactive Websites &amp; Context-Aware AI Assistants</h1>
+          <p>
+            NovaStudio crafts WordPress platforms, custom Three.js experiences, and secure OpenAI-ready conversational widgets grounded in your live business knowledge.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn-blue" id="launch-widget-btn">Open Floating AI Chatbot</button>
+            <a href="#ai-architecture" class="btn-outline">Inspect OpenAI Architecture</a>
+          </div>
+        </div>
+
+        <!-- Embedded Live Chat Preview Card -->
+        <div class="embedded-chat-card" aria-label="Integrated AI Chatbot Demo">
+          <div class="chat-card-head">
+            <div class="bot-id">
+              <span class="bot-avatar" aria-hidden="true">AI</span>
+              <div>
+                <strong>NovaBot Assistant</strong>
+                <small id="mode-indicator">Demo Mode &bull; Context-Aware</small>
+              </div>
+            </div>
+            <button type="button" class="icon-btn" id="clear-chat-btn" title="Clear chat history">Reset</button>
+          </div>
+
+          <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
+
+          <div class="quick-prompts" aria-label="Suggested prompts">
+            <button type="button" class="prompt-chip" data-prompt="What services does NovaStudio offer?">Services</button>
+            <button type="button" class="prompt-chip" data-prompt="How much do your website packages cost?">Pricing</button>
+            <button type="button" class="prompt-chip" data-prompt="How long does a project take?">Timeline</button>
+            <button type="button" class="prompt-chip" data-prompt="How do you connect the OpenAI API securely?">OpenAI Setup</button>
+          </div>
+
+          <form class="chat-input-row" id="chat-form">
+            <label class="sr-only" for="chat-input">Ask NovaBot a question</label>
+            <input type="text" id="chat-input" placeholder="Ask about services, pricing, WordPress, or OpenAI..." autocomplete="off" required />
+            <button type="submit" class="btn-blue">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Host Website Content (Knowledge Source for Context-Aware Bot) -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="sec-head">
+          <span class="eyebrow">Host Website Knowledge Base</span>
+          <h2>Studio Services Grounding the Chatbot</h2>
+          <p>Ask NovaBot about any of these offerings—its responses stay aligned with our real catalog.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Custom WordPress &amp; Blocks</h3>
+            <p>Bespoke themes, WooCommerce storefronts, and Gutenberg block systems optimized for 95+ Lighthouse scores.</p>
+            <span class="meta">Turnaround: 2 &ndash; 4 weeks</span>
+          </article>
+          <article class="card">
+            <h3>Interactive 3D &amp; WebGL</h3>
+            <p>Product configurators, Three.js hero canvases, and motion-driven brand storytelling built with vanilla JS.</p>
+            <span class="meta">Turnaround: 3 &ndash; 5 weeks</span>
+          </article>
+          <article class="card">
+            <h3>AI Chatbot Integration</h3>
+            <p>Site-aware assistants wired to secure server-side OpenAI proxy endpoints or WordPress REST routes.</p>
+            <span class="meta">Turnaround: 1 &ndash; 2 weeks</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="packages">
+      <div class="container">
+        <div class="sec-head">
+          <span class="eyebrow">Transparent Scope</span>
+          <h2>Project Packages</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Launchpad Site</h3>
+            <p class="price">$650</p>
+            <p>Responsive 5-section landing page, SEO setup, and contact workflow.</p>
+          </article>
+          <article class="card highlight">
+            <h3>Growth + AI Assistant</h3>
+            <p class="price">$1,450</p>
+            <p>Multi-page website with custom WordPress architecture and embedded context-aware chatbot.</p>
+          </article>
+          <article class="card">
+            <h3>Enterprise Custom</h3>
+            <p class="price">$2,800+</p>
+            <p>Bilingual portal, interactive 3D scenes, custom APIs, and SLA support.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- OpenAI API Integration & Security Config Section -->
+    <section class="section" id="ai-architecture">
+      <div class="container arch-box">
+        <div>
+          <span class="eyebrow">Developer Configuration</span>
+          <h2>OpenAI API Integration (Zero Key Exposure)</h2>
+          <p>
+            API keys are <strong>never</strong> stored in browser JavaScript. By default, NovaBot runs in <strong>Context-Aware Demo Mode</strong>. To connect live OpenAI responses, deploy the included Node/Express or WordPress REST proxy (<code>backend-proxy-example/</code>) and point the endpoint below to your server.
+          </p>
+          <div class="proxy-config">
+            <label for="proxy-url-input">Optional Backend Proxy Endpoint</label>
+            <div class="proxy-row">
+              <input type="url" id="proxy-url-input" placeholder="e.g. https://yourdomain.com/wp-json/novabot/v1/chat" />
+              <button type="button" class="btn-teal" id="save-proxy-btn">Connect Endpoint</button>
+              <button type="button" class="btn-outline" id="reset-demo-btn">Use Demo Mode</button>
+            </div>
+            <p class="proxy-status" id="proxy-status">Current Mode: Local Context-Aware Demo Engine (Safe Offline Mode)</p>
+          </div>
+        </div>
+
+        <div class="code-card">
+          <h3>Request Payload Contract</h3>
+          <pre><code>POST /api/chat (Server-Side OpenAI Proxy)
+Content-Type: application/json
+
+{
+  "message": "What packages do you offer?",
+  "history": [...],
+  "siteContext": "NovaStudio services &amp; pricing"
+}</code></pre>
+          <p class="code-note">See <code>backend-proxy-example/server.example.js</code> and <code>wordpress-plugin-snippet.php</code> inside this project folder.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <p>&copy; <span id="year"></span> NovaStudio &mdash; Web Engineering Lab Project 07 (AI Chatbot Integration).</p>
+      <p>Dhaka, Bangladesh &bull; hello@novastudio-demo.dev</p>
+    </div>
+  </footer>
+
+  <!-- Floating Website Chatbot Launcher & Popup -->
+  <button type="button" class="fab-launcher" id="fab-launcher" aria-label="Open AI Chatbot">
+    <span>AI</span>
+    <span class="fab-badge" id="fab-badge">1</span>
+  </button>
+
+  <aside class="floating-widget" id="floating-widget" hidden aria-label="Floating AI Assistant">
+    <div class="widget-head">
+      <div>
+        <strong>NovaBot AI</strong>
+        <small>Context-Aware Support</small>
+      </div>
+      <button type="button" class="widget-close" id="widget-close" aria-label="Minimize chatbot">&times;</button>
+    </div>
+    <div class="widget-messages" id="widget-messages"></div>
+    <form class="widget-form" id="widget-form">
+      <input type="text" id="widget-input" placeholder="Type a message..." autocomplete="off" required />
+      <button type="submit">Send</button>
+    </form>
+  </aside>
+
+  <script src="./js/knowledge.js"></script>
+  <script src="./js/chatbot.js"></script>
+</body>
+</html>
